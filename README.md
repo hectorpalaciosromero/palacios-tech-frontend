@@ -62,7 +62,7 @@ El proyecto está orquestado con **Vite** para ofrecer una velocidad de compilac
 
 ```bash
 # 1. Clonar este repositorio
-git clone https://github.com/hectorpalaciosromero/palacios-tech.git
+git clone https://github.com/hectorpalaciosromero/palacios-tech-frontend.git
 
 # 2. Entrar a la carpeta raíz e instalar todas las paqueterías Node
 cd palacios-tech && npm install
